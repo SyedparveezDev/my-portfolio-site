@@ -956,7 +956,7 @@ export default function Portfolio() {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-center md:text-left mb-4 md:mb-0">
               <p className="text-slate-600 dark:text-slate-400">
-                © 2025 Syed Parveez Afham. Crafted with ❤️ using Next,js and Tailwind CSS.
+                © 2025 Syed Parveez Afham. Crafted with ❤️ using Next.js and Tailwind CSS.
               </p>
             </div>
             <div className="flex items-center gap-6">
